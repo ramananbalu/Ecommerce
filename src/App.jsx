@@ -20,7 +20,7 @@ function App() {
       <AuthProvider>
         <CartProvider>
           <FavoritesProvider>
-            <Router>
+            <Router basename="/Ecommerce">
               <div className="min-h-screen bg-gray-50">
                 <Header />
                 <Routes>
